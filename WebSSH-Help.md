@@ -9,17 +9,17 @@
 </ul>
 <h2>Table of Contents</h2>
 <ol>
-<li><a href="https://claude.ai/chat/d0abccad-59c1-4780-a9ab-394d120b044d#features">Features</a></li>
-<li><a href="https://claude.ai/chat/d0abccad-59c1-4780-a9ab-394d120b044d#quick-start">Quick Start</a></li>
-<li><a href="https://claude.ai/chat/d0abccad-59c1-4780-a9ab-394d120b044d#configuration">Configuration</a></li>
-<li><a href="https://claude.ai/chat/d0abccad-59c1-4780-a9ab-394d120b044d#user-guide">User Guide</a></li>
-<li><a href="https://claude.ai/chat/d0abccad-59c1-4780-a9ab-394d120b044d#reverse-proxy-nginx">Reverse Proxy (Nginx)</a></li>
-<li><a href="https://claude.ai/chat/d0abccad-59c1-4780-a9ab-394d120b044d#data-storage-and-backup">Data Storage and Backup</a></li>
-<li><a href="https://claude.ai/chat/d0abccad-59c1-4780-a9ab-394d120b044d#security-notes">Security Notes</a></li>
-<li><a href="https://claude.ai/chat/d0abccad-59c1-4780-a9ab-394d120b044d#rest-api">REST API</a></li>
-<li><a href="https://claude.ai/chat/d0abccad-59c1-4780-a9ab-394d120b044d#version-number">Version Number</a></li>
-<li><a href="https://claude.ai/chat/d0abccad-59c1-4780-a9ab-394d120b044d#building-from-source">Building from Source</a></li>
-<li><a href="https://claude.ai/chat/d0abccad-59c1-4780-a9ab-394d120b044d#faq">FAQ</a></li>
+<li><a href="#features">Features</a></li>
+<li><a href="#quick-start">Quick Start</a></li>
+<li><a href="#configuration">Configuration</a></li>
+<li><a href="#user-guide">User Guide</a></li>
+<li><a href="#reverse-proxy-nginx">Reverse Proxy (Nginx)</a></li>
+<li><a href="#data-storage-and-backup">Data Storage and Backup</a></li>
+<li><a href="#security-notes">Security Notes</a></li>
+<li><a href="#rest-api">REST API</a></li>
+<li><a href="#version-number">Version Number</a></li>
+<li><a href="#building-from-source">Building from Source</a></li>
+<li><a href="#faq">FAQ</a></li>
 </ol>
 <hr>
 <h2>Features</h2>
@@ -135,17 +135,17 @@ WebSSH is a self-hosted, browser-based SSH client (similar to Xshell) written in
 
 ## Table of Contents
 
-1. [[Features](https://claude.ai/chat/d0abccad-59c1-4780-a9ab-394d120b044d#features)](#features)
-2. [[Quick Start](https://claude.ai/chat/d0abccad-59c1-4780-a9ab-394d120b044d#quick-start)](#quick-start)
-3. [[Configuration](https://claude.ai/chat/d0abccad-59c1-4780-a9ab-394d120b044d#configuration)](#configuration)
-4. [[User Guide](https://claude.ai/chat/d0abccad-59c1-4780-a9ab-394d120b044d#user-guide)](#user-guide)
-5. [[Reverse Proxy (Nginx)](https://claude.ai/chat/d0abccad-59c1-4780-a9ab-394d120b044d#reverse-proxy-nginx)](#reverse-proxy-nginx)
-6. [[Data Storage and Backup](https://claude.ai/chat/d0abccad-59c1-4780-a9ab-394d120b044d#data-storage-and-backup)](#data-storage-and-backup)
-7. [[Security Notes](https://claude.ai/chat/d0abccad-59c1-4780-a9ab-394d120b044d#security-notes)](#security-notes)
-8. [[REST API](https://claude.ai/chat/d0abccad-59c1-4780-a9ab-394d120b044d#rest-api)](#rest-api)
-9. [[Version Number](https://claude.ai/chat/d0abccad-59c1-4780-a9ab-394d120b044d#version-number)](#version-number)
-10. [[Building from Source](https://claude.ai/chat/d0abccad-59c1-4780-a9ab-394d120b044d#building-from-source)](#building-from-source)
-11. [[FAQ](https://claude.ai/chat/d0abccad-59c1-4780-a9ab-394d120b044d#faq)](#faq)
+1. [[Features](#features)](#features)
+2. [[Quick Start](#quick-start)](#quick-start)
+3. [[Configuration](#configuration)](#configuration)
+4. [[User Guide](#user-guide)](#user-guide)
+5. [[Reverse Proxy (Nginx)](#reverse-proxy-nginx)](#reverse-proxy-nginx)
+6. [[Data Storage and Backup](#data-storage-and-backup)](#data-storage-and-backup)
+7. [[Security Notes](#security-notes)](#security-notes)
+8. [[REST API](#rest-api)](#rest-api)
+9. [[Version Number](#version-number)](#version-number)
+10. [[Building from Source](#building-from-source)](#building-from-source)
+11. [[FAQ](#faq)](#faq)
 
 ---
 
@@ -320,7 +320,7 @@ Click 📁 on a session row to open an SFTP tab. It uses the credentials saved f
 - **Download**: the ⬇ button on a file row.
 - **Rename / Delete**: the matching buttons on each row. Deleting a directory removes everything inside it, and you are asked to confirm first.
 
-> When accessing WebSSH through a reverse proxy such as Nginx, request buffering must be turned off. Otherwise the upload progress jumps straight to 100%. See [[Reverse Proxy](https://claude.ai/chat/d0abccad-59c1-4780-a9ab-394d120b044d#reverse-proxy-nginx)](#reverse-proxy-nginx).
+> When accessing WebSSH through a reverse proxy such as Nginx, request buffering must be turned off. Otherwise the upload progress jumps straight to 100%. See [[Reverse Proxy](#reverse-proxy-nginx)](#reverse-proxy-nginx).
 
 ### SSH tunnels
 
